@@ -1,0 +1,619 @@
+/* ==========================================================
+   Google Font
+========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================================
+   Global Styles
+========================================================== */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+
+  min-height:100vh;
+
+  background:linear-gradient(135deg, #ebe7ef, #e4c4d8, #e7e1ef);
+
+  background-size:400% 400%;
+
+  animation:gradientAnimation 15s ease infinite;
+
+  color:#333;
+
+}
+
+@keyframes gradientAnimation{
+
+  0%{background-position:0% 50%;}
+
+  50%{background-position:100% 50%;}
+
+  100%{background-position:0% 50%;}
+
+}
+
+/* ==========================================================
+   Container
+========================================================== */
+
+.container{
+
+  width:100%;
+
+  min-height:100vh;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  padding:30px;
+
+}
+
+/* ==========================================================
+   Glass Card
+========================================================== */
+
+.card{
+
+  width:100%;
+
+  max-width:950px;
+
+  background: rgba(138, 94, 94, 0.15);
+
+  backdrop-filter:blur(18px);
+
+  border-radius:20px;
+
+  padding:40px;
+
+  box-shadow:0 12px 30px rgba(0,0,0,.2);
+
+  border:1px solid rgba(255,255,255,.2);
+
+  animation:fadeIn .7s ease;
+
+}
+
+@keyframes fadeIn{
+
+  from{
+
+    opacity:0;
+
+    transform:translateY(20px);
+
+  }
+
+  to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+  }
+
+}
+
+/* ==========================================================
+   Headings
+========================================================== */
+
+h1{
+
+  text-align:center;
+
+  color: #591a39;
+
+  font-size:38px;
+
+  margin-bottom:15px;
+
+}
+
+h2{
+
+  color: #703a3a;
+
+  margin-top:25px;
+
+  margin-bottom:15px;
+
+}
+
+h3{
+
+  color:white;
+
+  margin-bottom:10px;
+
+}
+
+p{
+
+  color:white;
+
+  line-height:1.7;
+
+}
+
+/* ==========================================================
+   Login Box
+========================================================== */
+
+.login-box{
+
+  max-width:500px;
+
+  margin:auto;
+
+}
+
+/* ==========================================================
+   Form Elements
+========================================================== */
+
+input{
+
+  width:100%;
+
+  padding:15px;
+
+  margin-top:15px;
+
+  border:none;
+
+  border-radius:12px;
+
+  font-size:16px;
+
+  outline:none;
+
+}
+
+input:focus{
+
+  box-shadow:0 0 10px rgba(255,255,255,.6);
+
+}
+
+button{
+
+  width:100%;
+
+  padding:15px;
+
+  margin-top:20px;
+
+  border:none;
+
+  border-radius:12px;
+
+  cursor:pointer;
+
+  background:#ffffff;
+
+  color: #a5263e;
+
+  font-size:17px;
+
+  font-weight:bold;
+
+  transition:.3s;
+
+}
+
+button:hover{
+
+  transform:translateY(-2px);
+
+  background:#ececec;
+
+}
+/* ==========================================================
+   Navbar
+========================================================== */
+
+nav {
+  width: 100%;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+nav h2 {
+  color: white;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+nav div {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #FFE082;
+}
+
+/* ==========================================================
+   Dashboard Grid
+========================================================== */
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 20px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.info-card {
+  background: rgba(255,255,255,0.18);
+  backdrop-filter: blur(12px);
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.info-card:hover {
+  transform: translateY(-6px);
+}
+
+.info-card h3 {
+  color: white;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.info-card h1 {
+  color: white;
+  font-size: 38px;
+}
+
+/* ==========================================================
+   Sections
+========================================================== */
+
+.section {
+  margin-top: 30px;
+}
+
+.section h2 {
+  color: white;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+.section p,
+.section li {
+  color: white;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.section ul {
+  padding-left: 25px;
+}
+
+.section li {
+  margin-bottom: 10px;
+}
+
+/* ==========================================================
+   Tables
+========================================================== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+th {
+  background: rgba(255,255,255,0.25);
+  color: white;
+  padding: 15px;
+  font-size: 18px;
+}
+
+td {
+  background: rgba(255,255,255,0.12);
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 17px;
+}
+
+tr:hover td {
+  background: rgba(255,255,255,0.18);
+}
+
+/* ==========================================================
+   Messages
+========================================================== */
+
+.success {
+  color: #7a294e;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.error {
+  color: #df97a5;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* ==========================================================
+   Login Box
+========================================================== */
+
+.login-box {
+  max-width: 520px;
+  margin: auto;
+}
+
+.login-box table {
+  margin-top: 25px;
+}
+
+.login-box h1 {
+  text-align: center;
+}
+
+.login-box p {
+  text-align: center;
+  color: white;
+}
+
+/* ==========================================================
+   Sidebar Layout
+========================================================== */
+
+.page-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 260px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 5px 0 20px rgba(0,0,0,0.2);
+}
+
+.logo {
+  text-align: center;
+  color: white;
+  margin-bottom: 35px;
+}
+
+.logo h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.logo p {
+  font-size: 15px;
+  opacity: 0.8;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  padding: 14px 18px;
+  border-radius: 12px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  background: rgba(255,255,255,0.25);
+  transform: translateX(5px);
+}
+
+.active {
+  background: white;
+  color: #c7a6ea !important;
+  font-weight: bold;
+}
+
+.user-box {
+  text-align: center;
+  color: white;
+}
+
+.user-box h3 {
+  margin-bottom: 6px;
+}
+
+.user-box p {
+  opacity: 0.85;
+  margin-bottom: 20px;
+}
+
+.user-box button {
+  width: 100%;
+}
+
+/* ==========================================================
+   Main Content
+========================================================== */
+
+.main-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  overflow-y: auto;
+}
+
+/* ==========================================================
+   Lists
+========================================================== */
+
+ul {
+  padding-left: 20px;
+}
+
+ul li {
+  margin-bottom: 10px;
+  font-size: 17px;
+}
+
+/* ==========================================================
+   Success & Error Messages
+========================================================== */
+
+.success {
+  color: #c86788;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.error {
+  color: #ff5252;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+/* ==========================================================
+   Scrollbar
+========================================================== */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.35);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255,255,255,0.5);
+}
+
+/* ==========================================================
+   Animations
+========================================================== */
+
+.card,
+.info-card,
+.login-box {
+  animation: fadeIn 0.7s ease;
+}
+
+@keyframes fadeIn {
+
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media (max-width: 900px) {
+
+  .page-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .card {
+    padding: 25px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .menu a {
+    font-size: 16px;
+  }
+}
